@@ -1,1 +1,1 @@
-# claude-editor
+# claude-editor  https://drive.google.com/drive/folders/1CFgvKjcwMxZSTAdk0J1jE2vFuWSuCa9J?usp=sharing study the reference video in the drive and install everything you need to edit my main video in the reference video in the drive, but first show me a visual story board of how you plan to edit it so that i can approve first.
